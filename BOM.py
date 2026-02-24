@@ -5,7 +5,6 @@ from enum import Enum
 
 class Item:
     def __init__(self, item_code: str, description: str, item_type: ItemType, lead_time: int=0):
-        if self
     
     id: int #internal unique reference
     item_code: str #business identifier
@@ -18,6 +17,8 @@ class ItemType:
     SUBASSEMBLY =  "SUB"
     RAW_MATERIAL = "RM"
 
+#unemployeed AF
+#unemployeed AF
 #unemployeed AF
 #unemployeed AF
 #unemployeed AF
