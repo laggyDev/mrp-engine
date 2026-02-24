@@ -18,12 +18,6 @@ class ItemType:
     SUBASSEMBLY =  "SUB"
     RAW_MATERIAL = "RM"
 
-
 #unemployeed AF
 #unemployeed AF
 #unemployeed AF
-#unemployeed AF
-#unemployeed AF
-#unemployeed AF
-#unemployeed AF
-
