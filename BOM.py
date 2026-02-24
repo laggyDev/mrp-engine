@@ -22,3 +22,4 @@ class ItemType:
 #unemployeed AF
 #unemployeed AF
 #unemployeed AF
+#unemployeed AF
