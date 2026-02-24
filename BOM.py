@@ -19,6 +19,6 @@ class ItemType:
     RAW_MATERIAL = "RM"
 
 #unemployeed AF
-
+#unemployeed AF
 #
 
